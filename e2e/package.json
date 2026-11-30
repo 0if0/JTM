@@ -4,9 +4,14 @@
   "scripts": {
     "postinstall": "playwright install chromium",
     "test:e2e": "playwright test",
-    "test:e2e:headed": "playwright test --headed"
+    "test:e2e:headed": "playwright test --headed",
+    "demo:record": "node demo/record-demo.mjs",
+    "demo:gif": "node demo/make-gif.mjs",
+    "demo:cleanup": "node demo/record-demo.mjs --cleanup"
   },
   "devDependencies": {
-    "@playwright/test": "^1.49.1"
+    "@playwright/test": "^1.49.1",
+    "gifenc": "^1.0.3",
+    "pngjs": "^7.0.0"
   }
 }
